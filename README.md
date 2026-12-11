@@ -1,0 +1,1 @@
+11thLecture.  ArgoCD, FluxCD 를 제외하고, Cloud Computing / 쿠버네티스 환경에서의 CI/CD 에 대해 현재 폴더 pptx 자료 (9주차 자료 제외), 인터넷 자료, GCP에서의 CI/CD 의 자료 등을 기반으로, '11주차_Cloud_Computing_CICD-보충자료_20261211.pptx ' 로 정리해줘. 슬라이드 형식은 '9주차_GitHubActions-CICD-GitOps-보충자료_20261206.pptx' 참조.
